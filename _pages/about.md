@@ -15,15 +15,17 @@ My research asks what it takes for AI systems to stay safe as they become more c
 * **Collusion and covert coordination.** How agents coordinate against their overseers and hide it, in text and through latent channels between models.
 * **Multi-agent safety and oversight.** Monitors and controls that still work when agents interact and communicate in ways humans cannot read.
 
-My PhD so far has focused on the first goal, and I am now extending it to the second and third.
-
 News
 ======
-* **2026:** "Why Jailbreaks Succeed in Diffusion Language Models" accepted at **NeurIPS 2026**.
-* **2026:** Named a **Top Reviewer** at NeurIPS 2026 and a **Notable Reviewer** at ICLR 2026.
-* **2026:** "Continual Safety Alignment via Gradient-Based Sample Selection" accepted at **ACL Findings 2026**.
-* **2026:** "Curvature-Aware Safety Restoration in LLMs Fine-Tuning" accepted at **TMLR**.
-* **2026:** "Rethinking Deep Alignment Through the Lens of Incomplete Safety Learning" accepted at **AAAI 2026**.
+* **Oct 2026:** Received a NeurIPS 2026 award to attend the conference, covering registration and hotel.
+* **Sep 2026:** "Why Jailbreaks Succeed in Diffusion Language Models: An Energy Landscape Analysis" and "Safety Fragility Is a Routing Problem: The Attention Bottleneck Between Harm Detection and Refusal" accepted at **NeurIPS 2026**.
+* **Sep 2026:** Named a **Top Reviewer** at NeurIPS 2026.
+* **Nov 2025:** "Rethinking Deep Alignment Through the Lens of Incomplete Safety Learning" accepted at **AAAI 2026**.
+* **Mar 2025:** "Continual Safety Alignment via Gradient-Based Sample Selection" accepted at **ACL Findings**.
+* **Mar 2025:** "Curvature-Aware Safety Restoration in LLMs Fine-Tuning" accepted at **TMLR**.
+* **Sep 2024:** Started my PhD at A2I2, Deakin University.
+* **Mar 2024:** Awarded a PhD scholarship.
+* **Jun 2023:** "Global Contrastive Learning for Long-Tailed Classification" accepted at **TMLR**.
 
 Education
 ======
