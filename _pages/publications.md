@@ -10,7 +10,7 @@ Full list on [Google Scholar](https://scholar.google.com/citations?user=yFLbTtkA
 Conference and journal papers
 ======
 
-1. **Thong Bach**, Dung Nguyen, Thao Minh Le, Truyen Tran. **Safety Fragility Is a Routing Problem: The Attention Bottleneck Between Harm Detection and Refusal.** *NeurIPS*, 2026.
+1. **Thong Bach**, Dung Nguyen, Thao Minh Le, Truyen Tran. **Safety Fragility Is a Routing Problem: The Attention Bottleneck Between Harm Detection and Refusal.** *ICLR*, 2027.
 2. **Thong Bach**, Dung Nguyen, Thao Minh Le, Truyen Tran. **Why Jailbreaks Succeed in Diffusion Language Models: An Energy Landscape Analysis.** *NeurIPS*, 2026.
 3. **Thong Bach**, Dung Nguyen, Thao Minh Le, Truyen Tran. **Continual Safety Alignment via Gradient-Based Sample Selection.** *Findings of ACL*, 2026.
 4. **Thong Bach**, Dung Nguyen, Thao Minh Le, Truyen Tran. **Rethinking Deep Alignment Through the Lens of Incomplete Safety Learning.** *AAAI*, 2026.
