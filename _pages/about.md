@@ -17,6 +17,7 @@ My research asks what it takes for AI systems to stay safe as they become more c
 
 News
 ======
+* **Dec 2026:** "Safety Fragility Is a Routing Problem: The Attention Bottleneck Between Harm Detection and Refusal" accepted at **ICLR 2027**.
 * **Oct 2026:** Received a NeurIPS 2026 award to attend the conference, covering registration and hotel.
 * **Sep 2026:** "Why Jailbreaks Succeed in Diffusion Language Models: An Energy Landscape Analysis" accepted at **NeurIPS 2026**.
 * **Sep 2026:** Named a **Top Reviewer** at NeurIPS 2026.
