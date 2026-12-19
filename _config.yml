@@ -11,7 +11,7 @@ locale                   : "en-US"
 title                    : "Thong Bach"
 title_separator          : "-"
 name                     : &name "Thong Bach"
-description              : &description "Machine learning lover"
+description              : &description "PhD candidate in AI safety at Deakin University"
 url                      : https://meobach.github.io # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
 repository               : "meobach/meobach.github.io"
@@ -24,11 +24,11 @@ author:
   avatar           : "1595438528562.jfif"
   name             : "Thong Bach"
   pronouns         : # example: "she/her"  
-  # bio              : ""
-  location         : "Geelong"
-  employer         : "Applied AI Institute, Deakin University"
+  bio              : "PhD Candidate in AI Safety"
+  location         : "Geelong, Australia"
+  employer         : "A2I2, Deakin University"
   uri              : # URL
-  email            : "thongbtqm@gmail.com" 
+  email            : "t.bach@deakin.edu.au"
 
   # Academic websites
   arxiv            : # URL - Update with the correct link to your profile
@@ -208,20 +208,6 @@ kramdown:
 
 
 # These settings control the types of collections used by the template
-collections:
-  teaching:
-    output: true
-    permalink: /:collection/:path/
-  publications:
-    output: true
-    permalink: /:collection/:path/
-  # portfolio:
-  #   output: true
-  #   permalink: /:collection/:path/
-  talks:
-    output: true
-    permalink: /:collection/:path/
-
 
 # These settings control how pages and collections are included in the site
 defaults:
