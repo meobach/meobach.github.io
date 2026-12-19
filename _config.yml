@@ -16,6 +16,10 @@ url                      : https://meobach.github.io # the base hostname & proto
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
 repository               : "meobach/meobach.github.io"
 
+# Visitor map at the bottom of the home page (ClustrMaps).
+# Paste the value after "d=" from your ClustrMaps widget code. Leave empty to hide the map.
+clustrmaps_id            : ""
+
 # Site Author - The following control what appear as part of the author content on the side bar.
 #               If a field is blank the icon and link will not appear, otherwise it will be shown.
 #               Additional customization can be done by editing /_includes/author-profile.html

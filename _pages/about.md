@@ -63,3 +63,5 @@ Skills
 * **Languages:** English (professional), Vietnamese (native).
 
 Download my full CV as a [PDF](/files/ThongBach_CV.pdf).
+
+{% include visitor-map.html %}
