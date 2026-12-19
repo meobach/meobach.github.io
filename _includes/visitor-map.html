@@ -1,6 +1,7 @@
 {% if site.visitor_map_src and site.visitor_map_src != "" %}
+{% if site.visitor_map_src contains "mapmyvisitors" %}{% assign vm_id = "mapmyvisitors" %}{% else %}{% assign vm_id = "clustrmaps" %}{% endif %}
 <h1 id="visitors">Visitors</h1>
 <div class="visitor-map" style="max-width: 600px; margin: 0 auto;">
-  <script type="text/javascript" src="{{ site.visitor_map_src }}"></script>
+  <script type="text/javascript" id="{{ vm_id }}" src="{{ site.visitor_map_src }}"></script>
 </div>
 {% endif %}
