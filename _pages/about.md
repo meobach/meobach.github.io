@@ -7,9 +7,9 @@ redirect_from:
   - /about.html
 ---
 
-I'm a PhD candidate in AI safety at the Applied Artificial Intelligence Initiative (A2I2), Deakin University, in Geelong, Australia. Before my PhD I spent five years building machine learning systems in industry in Vietnam, from face recognition to generative models and LLM assistants.
+I'm a PhD candidate in AI safety at the Applied Artificial Intelligence Initiative (A2I2), Deakin University, in Geelong, Australia.
 
-My research asks what it takes for AI systems to stay safe as they become more capable. I think of it as a chain: a model whose safety survives fine-tuning, that stays safe when it acts as an agent with tools, and that stays safe when many agents work together. My work has three goals:
+I study how to keep AI models safe as they become more capable. A model that is safe when it is released can lose that safety as it is put to use: when it is fine-tuned for a new task, when it acts as an agent with tools, and when it works alongside other agents. I want to understand why this happens and how to make safety hold at every step. My work has three goals:
 
 * **Robust single models.** Why safety alignment is shallow and fragile, and how to keep it stable under fine-tuning and continual adaptation.
 * **Collusion and covert coordination.** How agents coordinate against their overseers and hide it, in text and through latent channels between models.
@@ -44,13 +44,6 @@ Research experience
 * **Independent Researcher**, remote collaboration, 2022 to 2023
   * Global contrastive learning and adaptive temperature methods for long-tailed visual recognition (TMLR 2023).
 
-Industry experience
-======
-* **Machine Learning Team Lead**, Friendify.AI, Vietnam, 2023. Generative image models and LLM assistants with RAG.
-* **AI Engineer**, Vulcan Labs, Vietnam, 2020 to 2022. Production generative models for consumer apps.
-* **Data Scientist**, VnExpress, Vietnam, 2019 to 2020. Large-scale vision and content-similarity systems.
-* **ML Researcher**, Fujinet Systems, Vietnam, 2018 to 2019. Real-time face recognition systems.
-
 Professional service
 ======
 * **Conference reviewer:** AISTATS (2024); AAAI (2025, 2026, 2027); ICLR (2025, 2026 Notable Reviewer, 2027); ICML (2026); NeurIPS (2026 Top Reviewer).
@@ -61,6 +54,13 @@ Skills
 * **Research methods:** safety alignment and fine-tuning, LoRA and parameter-efficient adaptation, activation probing and steering, multi-agent LLM environments, red-teaming and evaluation.
 * **Tools:** Python, PyTorch, Hugging Face Transformers, LaTeX.
 * **Languages:** English (professional), Vietnamese (native).
+
+Industry experience
+======
+* **Machine Learning Team Lead**, Friendify.AI, Vietnam, 2023. Generative image models and LLM assistants with RAG.
+* **AI Engineer**, Vulcan Labs, Vietnam, 2020 to 2022. Production generative models for consumer apps.
+* **Data Scientist**, VnExpress, Vietnam, 2019 to 2020. Large-scale vision and content-similarity systems.
+* **ML Researcher**, Fujinet Systems, Vietnam, 2018 to 2019. Real-time face recognition systems.
 
 Download my full CV as a [PDF](/files/ThongBach_CV.pdf).
 
