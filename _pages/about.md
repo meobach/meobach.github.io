@@ -23,6 +23,7 @@ News
 * **Sep 2026:** Named a **Top Reviewer** at NeurIPS 2026.
 * **Mar 2026:** "Continual Safety Alignment via Gradient-Based Sample Selection" accepted at **ACL Findings**.
 * **Mar 2026:** "Curvature-Aware Safety Restoration in LLMs Fine-Tuning" accepted at **TMLR**.
+* **Jan 2026:** Recognized as an **Outstanding Reviewer** at ICLR 2026.
 * **Nov 2025:** "Rethinking Deep Alignment Through the Lens of Incomplete Safety Learning" accepted at **AAAI 2026**.
 * **Sep 2024:** Started my PhD at A2I2, Deakin University.
 * **Mar 2024:** Awarded a PhD scholarship.
@@ -46,7 +47,7 @@ Research experience
 
 Professional service
 ======
-* **Conference reviewer:** AISTATS (2024); AAAI (2025, 2026, 2027); ICLR (2025, 2026 Notable Reviewer, 2027); ICML (2026); NeurIPS (2026 Top Reviewer).
+* **Conference reviewer:** AISTATS (2024); AAAI (2025, 2026, 2027); ICLR (2025, 2026 Outstanding Reviewer, 2027); ICML (2026); NeurIPS (2026 Top Reviewer).
 * **Journal reviewer:** TMLR, 2024 to present.
 
 Skills
